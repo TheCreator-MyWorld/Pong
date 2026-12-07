@@ -1,0 +1,1 @@
+global.jogo = !global.jogo
